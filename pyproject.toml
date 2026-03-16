@@ -1,11 +1,14 @@
 [project]
-name = "rhttp"
+name = "rhttpx"
 version = "0.1.0"
 description = "rhttpx - Retrying HTTPX Client Package.\nProvides synchronous and asynchronous HTTP clients with exponential backoff retries."
 authors = [
     { name = "Alex Semenyaka", email = "alex.semenyaka@gmail.com" },
 ]
-dependencies = []
+dependencies = [
+    "httpx>=0.24.0",
+    "tenacity>=8.2.0"
+]
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }

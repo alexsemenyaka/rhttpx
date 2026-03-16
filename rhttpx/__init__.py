@@ -5,7 +5,7 @@ Provides synchronous and asynchronous HTTP clients with exponential backoff retr
 
 import importlib.metadata
 
-_metadata = importlib.metadata.metadata("rhttp")
+_metadata = importlib.metadata.metadata("rhttpx")
 __version__ = _metadata["Version"]
 __author__ = _metadata["Author-email"]
 __license__ = _metadata["License"]
